@@ -26,5 +26,11 @@ public class Main extend Activity {
 }
 ```
 
-And a simple AndroidManifest.xml file to describe your application
+And a simple AndroidManifest.xml file to describe your application (you can copy it from anywhere in the repository, but please change the package name and the name of the test application). Use build.sh or build.bat in this repository to compile it, and it will give you a signed APK in the current directory.     
+If using android-x86 to build the project, then you can simple copy it somewhere that the Package Installer have proper permissions to install packages, say in your **Download** folder. You will have to enable **Allow installation from non-market applications** in system settings. It's okay, because you will only install/uninstall your very own applications.
+
+
+
+
+
 
