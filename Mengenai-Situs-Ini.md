@@ -1,0 +1,1 @@
+Situs ini tadinya adalah tempat saya menuliskan pikiran dan ide-ide mengenai segala sesuatu yang berhubungan dengan pemrograman Android, yang secara khusus bagi saya pribadi lebih dikhususkan untuk dipakai di lingkungan komputer yang menggunakan sistem operasi Android-x86, seperti yang saya pakai sendiri.
